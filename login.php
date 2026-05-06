@@ -1,9 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-	<title>login</title>
-    <meta charset="utf-8">
-</head>
+    <?php include 'header.inc'; ?>
 <body>
     <h1>Login</h1>
     <form action="process.php" method="post">
@@ -15,5 +12,6 @@
         <input type="hidden" name = "token" value = "abc123">
         <input type="submit" value="login">
     </form>
+    <?php include 'footer.inc'; ?>
 </body>
 </html>
